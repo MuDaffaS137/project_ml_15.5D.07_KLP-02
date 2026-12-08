@@ -1,0 +1,9 @@
+{
+  "source_file": "IMDB Dataset.csv",
+  "n_unique_reviews": 49582,
+  "n_dup_removed": 418,
+  "n_train": 34707,
+  "n_test": 14875,
+  "seed": 42,
+  "test_size": 0.3
+}
